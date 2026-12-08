@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo F">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6EEE2"/>
+      <stop offset="1" stop-color="#E8D9C4"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A5F3C"/>
+      <stop offset="1" stop-color="#5E3F28"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="5" y="5" width="54" height="54" rx="13" fill="none" stroke="#C9A77E" stroke-width="1" opacity=".7"/>
+  <!-- Fût du F, légèrement galbé -->
+  <path d="M27.2 17.5 C26.6 27 26.9 38 25.6 46.6" fill="none" stroke="url(#ink)" stroke-width="4.6" stroke-linecap="round"/>
+  <!-- Barre haute en arabesque -->
+  <path d="M19.5 20.2 C25 17 32 16.4 38.5 16.8 C42.5 17 45 15.6 46.4 13.6" fill="none" stroke="url(#ink)" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="46.6" cy="13.4" r="2.1" fill="#B08257"/>
+  <!-- Barre médiane -->
+  <path d="M27 32.4 C31 31.6 35 31.4 39.2 31.9" fill="none" stroke="url(#ink)" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Empattement bas -->
+  <path d="M19.8 47.4 C23.5 46.6 28 46.6 32 47.2" fill="none" stroke="#B08257" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
